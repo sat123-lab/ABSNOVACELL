@@ -1005,6 +1005,20 @@ section#intro {
   width: 100%;
 }
 
+/* Social Media Icons Styling */
+footer .d-flex.gap-3 a {
+  color: #ffffff !important;
+  font-size: 1.5rem;
+  transition: all 0.3s ease;
+  opacity: 0.8;
+}
+
+footer .d-flex.gap-3 a:hover {
+  color: #ffffff !important;
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
 @media only screen and (max-width: 991px) {
   .footer-menu table.schedule {
     width: 100%;
